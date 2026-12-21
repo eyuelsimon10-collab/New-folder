@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For yene Bitu ❤️ | From Eyu</title>
+
+    <style>
+
+        /* RESET */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #fff5f8;
+            color: #54313e;
+            overflow-x: hidden;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            width: 100%;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255,255,255,0.9);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #e75480;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #743b51;
+            margin-left: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #e75480;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 20px;
+
+            background: linear-gradient(
+                135deg,
+                #ffd6e2,
+                #fff0f5,
+                #ffc0cb
+            );
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .small-title {
+            color: #d6336c;
+            letter-spacing: 4px;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 8vw, 75px);
+            color: #d6336c;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #744354;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 30px;
+            background: #e75480;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .hero-btn:hover {
+            background: #b83260;
+            transform: translateY(-4px);
+        }
+
+        /* COMMON SECTION */
+
+        section {
+            padding: 75px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 34px;
+            color: #d6336c;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            color: #98717f;
+            margin-bottom: 35px;
+        }
+
+        /* PHOTO GALLERY */
+
+        .gallery-section {
+            background: white;
+        }
+
+        .gallery {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .slider {
+            width: 340px;
+            height: 420px;
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(214,51,108,0.2);
+            border: 6px solid #ffe0e9;
+            background: #fff0f5;
+        }
+
+        .slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 0.4s;
+        }
+
+        .arrow {
+            width: 45px;
+            height: 45px;
+            border: none;
+            background: #e75480;
+            color: white;
+            border-radius: 50%;
+            font-size: 22px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .arrow:hover {
+            background: #b83260;
+            transform: scale(1.1);
+        }
+
+        #imageCount {
+            color: #d6336c;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .gallery-caption {
+            color: #b05b78;
+            font-style: italic;
+            margin-top: 15px;
+        }
+
+        /* LOVE LETTER */
+
+        .letter-section {
+            background: #fff0f5;
+        }
+
+        .letter {
+            max-width: 750px;
+            margin: auto;
+            padding: 40px;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+            text-align: left;
+            line-height: 2;
+        }
+
+        .letter p {
+            margin-bottom: 18px;
+        }
+
+        .letter h3 {
+            color: #d6336c;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .signature {
+            text-align: right;
+            color: #d6336c;
+            font-weight: bold;
+        }
+
+        /* SURPRISE */
+
+        .surprise-section {
+            background: white;
+        }
+
+        .surprise-box {
+            max-width: 650px;
+            margin: auto;
+            padding: 35px;
+            border-radius: 25px;
+            background: #ffe4ec;
+        }
+
+        .surprise-box p {
+            line-height: 1.9;
+            margin-top: 15px;
+        }
+
+        .surprise-btn {
+            border: none;
+            padding: 15px 30px;
+            background: #e75480;
+            color: white;
+            border-radius: 30px;
+            font-size: 16px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .surprise-message {
+            display: none;
+            margin-top: 25px;
+            color: #c2185b;
+            line-height: 1.8;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 35px 15px;
+            background: #d6336c;
+            color: white;
+            text-align: center;
+            line-height: 2;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        /* FLOATING HEARTS */
+
+        .heart {
+            position: fixed;
+            bottom: -30px;
+            color: #e75480;
+            font-size: 22px;
+            pointer-events: none;
+            animation: floatUp 7s linear infinite;
+            z-index: 200;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+
+            20% {
+                opacity: 0.7;
+            }
+
+            100% {
+                transform: translateY(-110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 700px) {
+
+            header {
+                padding: 15px 5%;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 12px;
+            }
+
+            section {
+                padding: 55px 5%;
+            }
+
+            .slider {
+                width: 250px;
+                height: 330px;
+            }
+
+            .gallery {
+                gap: 7px;
+            }
+
+            .arrow {
+                width: 35px;
+                height: 35px;
+                font-size: 17px;
+            }
+
+            .letter {
+                padding: 25px;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <div class="logo">
+          yene  Bitu ❤️
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#letter">My Letter</a>
+            <a href="#surprise">Surprise</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="small-title">
+                A LITTLE WEBSITE MADE WITH LOVE
+            </div>
+
+            <h1>Hey Bitu ❤️</h1>
+
+            <p>
+                In a world full of beautiful things,
+                you are one of my favorite blessings.
+                This little website is dedicated to you.
+            </p>
+
+            <a href="#gallery" class="hero-btn">
+                 Our Memories 💕
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO GALLERY -->
+
+    <section class="gallery-section" id="gallery">
+
+        <h2 class="section-title">
+            Beautiful Memories 📸
+        </h2>
+
+        <p class="section-subtitle">
+            Every picture tells a beautiful story.
+        </p>
+
+        <div class="gallery">
+
+            <button class="arrow" onclick="previousImage()">
+                ❮
+            </button>
+
+            <div class="slider">
+
+                <img id="slideImage"
+                     src="images/photo1.jpg"
+                     alt="Bitu's memories">
+
+            </div>
+
+            <button class="arrow" onclick="nextImage()">
+                ❯
+            </button>
+
+        </div>
+
+        <p id="imageCount">1 / 15 ❤️</p>
+
+        <p class="gallery-caption">
+            My favorite moments, captured forever.
+        </p>
+
+    </section>
+
+
+    <!-- LOVE LETTER -->
+
+    <section class="letter-section" id="letter">
+
+        <h2 class="section-title">
+            A Letter For You 💌
+        </h2>
+
+        <p class="section-subtitle">
+            Something from my heart.
+        </p>
+
+        <div class="letter">
+
+            <h3>yene Bitu, ❤️</h3>
+
+            <p>
+                Sometimes words are not enough to explain
+                how special someone is. But today, I want
+                to remind you how much you mean to me.
+            </p>
+
+            <p>
+                Your smile brings happiness to my days.
+                Your presence makes ordinary moments
+                feel extraordinary.
+            </p>
+
+            <p>
+                I may not be perfect, and I may not always
+                find the right words, but I want you to know
+                that you are truly special to me.
+            </p>
+
+            <p>
+                I hope life gives you endless reasons to smile.
+                I hope your dreams come true, and I hope you
+                never forget how valuable you are.
+            </p>
+
+            <p>
+                Thank you for being yourself.
+                Thank you for being part of my story.
+            </p>
+
+            <p class="signature">
+                With love,<br>
+                Your Eyu ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SURPRISE -->
+
+    <section class="surprise-section" id="surprise">
+
+        <div class="surprise-box">
+
+            <h2 class="section-title">
+                One Last Surprise 🎁
+            </h2>
+
+            <p>
+                I have one more little message for you.
+                Are you ready?
+            </p>
+
+            <button class="surprise-btn" onclick="showSurprise()">
+                Open My Heart ❤️
+            </button>
+
+            <div class="surprise-message" id="surpriseMessage">
+
+                <h2>Dear Bitu 💗</h2>
+
+                <p>
+                    You deserve happiness, peace,
+                    beautiful opportunities, and endless smiles.
+                    Always believe in yourself.
+                </p>
+
+                <h3>
+                    You are truly special! 🌹
+                </h3>
+
+                <p>
+                    Forever grateful for you.<br>
+                    — Eyu ❤️
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Made With ❤️</h2>
+
+        <p>
+            Especially for Bitu
+        </p>
+
+        <p>
+            Created by Eyu | 2026
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // PHOTO COLLECTION
+        // Add between 5 and 15 image filenames here.
+
+        const photos = [
+            "images/photo1.jpg",
+            "images/photo2.jpg",
+            "images/photo3.jpg",
+            "images/photo4.jpg",
+            "images/photo5.jpg",
+            "images/photo6.jpg",
+            "images/photo7.jpg",
+            "images/photo8.jpg",
+            "images/photo9.jpg",
+            "images/photo10.jpg"
+        ];
+
+        let currentImage = 0;
+
+        function displayImage() {
+
+            const image = document.getElementById("slideImage");
+
+            image.style.opacity = "0";
+
+            setTimeout(() => {
+
+                image.src = photos[currentImage];
+
+                image.style.opacity = "1";
+
+                document.getElementById("imageCount").innerHTML =
+                    (currentImage + 1) + " / " + photos.length + " ❤️";
+
+            }, 200);
+
+        }
+
+        function nextImage() {
+
+            currentImage++;
+
+            if (currentImage >= photos.length) {
+                currentImage = 0;
+            }
+
+            displayImage();
+
+        }
+
+        function previousImage() {
+
+            currentImage--;
+
+            if (currentImage < 0) {
+                currentImage = photos.length - 1;
+            }
+
+            displayImage();
+
+        }
+
+        // AUTOMATIC SLIDESHOW
+
+        setInterval(nextImage, 4000);
+
+
+        // SURPRISE BUTTON
+
+        function showSurprise() {
+
+            const message =
+                document.getElementById("surpriseMessage");
+
+            if (message.style.display === "block") {
+
+                message.style.display = "none";
+
+            } else {
+
+                message.style.display = "block";
+
+                message.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+
+            }
+
+        }
+
+
+        // FLOATING HEART ANIMATION
+
+        function createHeart() {
+
+            const heart = document.createElement("div");
+
+            heart.className = "heart";
+
+            heart.innerHTML = "❤️";
+
+            heart.style.left = Math.random() * 100 + "vw";
+
+            heart.style.animationDuration =
+                (4 + Math.random() * 4) + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 8000);
+
+        }
+
+        setInterval(createHeart, 1200);
+
+    </script>
+
+</body>
+
+</html>
